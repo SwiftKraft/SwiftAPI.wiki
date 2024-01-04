@@ -15,6 +15,7 @@ However, there are still some base functions that will work regardless of which 
 If you seek to develop a plugin with this API, you may go to the [For Plugin Developers](For-Plugin-Developers) section. This documentation will only explain how to use the API, and expects you to already know how to use the C# coding language and how to make a NWAPI plugin for SCP: SL Servers.
 
 This documentation will cover:
+- Base functions of the API
 - Basic **Custom Item** creation
   - Firearms
   - Grenades
