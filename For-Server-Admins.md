@@ -4,7 +4,7 @@ This page will go over all of the functions and commands the base API Plugin wil
 
 # Commands
 
-- Targeters
+- [Targeters](#targeters)
 - Giving Custom Items
 - Displaying Custom Item Info
 
