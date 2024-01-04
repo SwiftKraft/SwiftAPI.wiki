@@ -4,7 +4,7 @@ Welcome, Server Admins and Owners!
 
 This page will go over all of the functions and commands the base API Plugin will offer, so that you can effectively use this plugin and the other plugins that depend on it.
 
-## Targeters
+# Targeters
 
 What are **Targeters** you ask? Well, it is very simple. Here is an example of it:
 
@@ -27,7 +27,7 @@ The Targeter can be entered into commands that support it to apply the command t
 - @UNARMED - All humans that have no firearms in their inventory.
 - @INVFULL - All humans that have a full inventory.
 
-## Giving Custom Items
+# Giving Custom Items
 
 To give a **Custom Item** to a player or a group of players, you can type `customitem <Custom Item ID> [Target]` (or `cust` for short) in your text-based Remote Admin panel. Custom Item IDs are separate from item IDs, they are registered upon plugin load, each plugin may add different custom items with different Custom Item IDs, so make sure to check them with `customitemlist` (or `clist` for short). 
 
@@ -45,7 +45,7 @@ You can also use Targeters to give a group of players Custom Items, like this:
 
 This will give all MTF operatives and Guards the Custom Item with the ID `debug_gun`. 
 
-## Checking Custom Item Info
+# Checking Custom Item Info
 
 To check what a custom item does (or what the developer describes it does), you can open your client console (the console that you can access by pressing the `~` key) and type `.info` while holding the Custom Item. This will display information about the Custom Item, if you are holding nothing, it will display the info of the first Custom Item in your inventory based on the order of your items, regular players can also do this with their client console as well. 
 
