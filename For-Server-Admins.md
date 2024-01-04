@@ -30,6 +30,8 @@ The Targeter can be entered into commands that support it to apply the command t
 
 To give a **Custom Item** to a player or a group of players, you can type `customitem <Custom Item ID> [Target]` (or `cust` for short) in your text-based Remote Admin panel. Custom Item IDs are separate from item IDs, they are registered upon plugin load, each plugin may add different custom items with different Custom Item IDs, so make sure to check them with `customitemlist` (or `clist` for short). 
 
+This command requires the permission to give items. 
+
 Here is an example of how to use the command:
 
 `customitem debug_gun 2`
@@ -41,3 +43,9 @@ You can also use Targeters to give a group of players Custom Items, like this:
 `customitem debug_gun @MTF`
 
 This will give all MTF operatives and Guards the Custom Item with the ID `debug_gun`. 
+
+## Checking Custom Item Info
+
+To check what a custom item does (or what the developer describes it does), you can open your client console (the console that you can access by pressing the `~` key) and type `.info` while holding the Custom Item. This will display information about the Custom Item, if you are holding nothing, it will display the info of the first Custom Item in your inventory based on the order of your items, regular players can also do this with their client console as well. 
+
+You may also do `info <Custom Item ID>` in your remote admin to check an item directly without having it in your inventory. 
