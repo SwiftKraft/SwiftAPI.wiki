@@ -25,6 +25,7 @@ The Targeter can be entered into commands that support it to apply the command t
 - @FLA - All instances of SCP-1507 (Pink Flamingos).
 - @ARMED - All humans that have a firearm in their inventory.
 - @UNARMED - All humans that have no firearms in their inventory.
+- @INVFULL - All humans that have a full inventory.
 
 ## Giving Custom Items
 
