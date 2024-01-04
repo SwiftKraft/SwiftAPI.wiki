@@ -16,10 +16,10 @@ What are **Targeters** you ask? Well, it is very simple. Here is an example of i
 
 This command gives every single player on the server a `debug_gun`. 
 
-The Targeter can be entered into commands that support it to apply the command to a group of players that fit the Targeter's criteria. `@ALL` simply applies the command to all the players. But there can be multiple Targeters that have a lot of specific uses. You can use the `listtargeters` (or `ltarg` for short) [currently not implemented] command to list all of them and see what they do. The Targeters that are in the base API are as follows:
+The Targeter can be entered into commands that support it to apply the command to a group of players that fit the Targeter's criteria. `@ALL` simply applies the command to all the players. But there can be multiple Targeters that have a lot of specific uses. You can use the `listtargeters` (or `ltarg` for short) _// Not implemented yet_ command to list all of them and see what they do. The Targeters that are in the base API are as follows:
 
 - @ALL - All players currently connected to the server.
-- @ALIVE - All players currently alive. // Not implemented yet
+- @ALIVE - All players currently alive. _// Not implemented yet_
 - @HUMAN - All humans.
 - @SCP - All players of the SCP faction (Excluding SCP-1507 instances).
 - @MTF - All MTF operative and Guards.
