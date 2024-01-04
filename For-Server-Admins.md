@@ -15,7 +15,7 @@ This command gives every single player on the server a `debug_gun`.
 The Targeter can be entered into commands that support it to apply the command to a group of players that fit the Targeter's criteria. `@ALL` simply applies the command to all the players. But there can be multiple types of Targeters that have a lot of specific uses. You can use the `targeterslist` (or `tlist` for short) _// Not implemented yet_ command to list all of them and see what they do. The Targeters that are in the base API are as follows:
 
 - @ALL - All players currently connected to the server.
-- @ALIVE - All players currently alive. _// Not implemented yet_
+- @ALIVE - All players currently alive. 
 - @HUMAN - All humans.
 - @SCP - All players of the SCP faction (Excluding SCP-1507 instances).
 - @MTF - All MTF operative and Guards.
