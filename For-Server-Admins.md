@@ -1,12 +1,8 @@
 Welcome, Server Admins and Owners! 
 
+# Overview
+
 This page will go over all of the functions and commands the base API Plugin will offer, so that you can effectively use this plugin and the other plugins that depend on it.
-
-# Commands
-
-- [Targeters](#targeters)
-- Giving Custom Items
-- Displaying Custom Item Info
 
 ## Targeters
 
