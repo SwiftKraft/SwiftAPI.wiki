@@ -6,7 +6,7 @@ This page will go over all of the functions and commands the base API Plugin wil
 
 # Targeters
 
-What are **Targeters** you ask? Well, it is very simple. Here is an example of it:
+What are Targeters you ask? Well, it is very simple. Here is an example of it:
 
 `cust debug_gun @ALL`
 
@@ -16,7 +16,7 @@ The Targeter can be entered into commands that support it to apply the command t
 
 - @ALL - All players currently connected to the server.
 - @ALIVE - All players currently alive. 
-- @DEAD - All players that are in Spectator. 
+- @DEAD - All players that are in Spectator. *// Not implemented yet*
 - @HUMAN - All humans.
 - @SCP - All players of the SCP faction (Excluding SCP-1507 instances).
 - @MTF - All MTF operative and Guards.
@@ -31,7 +31,7 @@ The Targeter can be entered into commands that support it to apply the command t
 
 # Giving Custom Items
 
-To give a **Custom Item** to a player or a group of players, you can type `customitem <Custom Item ID> [Target]` (or `cust` for short) in your text-based Remote Admin panel. Custom Item IDs are separate from item IDs, they are registered upon plugin load, each plugin may add different custom items with different Custom Item IDs, so make sure to check them with `customitemlist` (or `clist` for short). 
+To give a CustomItem to a player or a group of players, you can type `customitem <Custom Item ID> [Target]` (or `cust` for short) in your text-based Remote Admin panel. CustomItemIDs are separate from item IDs, they are registered upon plugin load, each plugin may add different custom items with different CustomItemIDs, so make sure to check them with `customitemlist` (or `clist` for short). 
 
 This command requires the permission to give items. 
 
@@ -39,9 +39,9 @@ Here is an example of how to use the command:
 
 `customitem debug_gun 2`
 
-This will give the Custom Item with the ID `debug_gun` to the player with the Player ID of `2`. 
+This will give the CustomItem with the ID `debug_gun` to the player with the PlayerID of `2`. 
 
-You can also use Targeters to give a group of players Custom Items, like this:
+You can also use Targeters to give a group of players CustomItems, like this:
 
 `customitem debug_gun @MTF`
 
@@ -49,9 +49,9 @@ This will give all MTF operatives and Guards the Custom Item with the ID `debug_
 
 # Checking Custom Item Info
 
-To check what a custom item does (or what the developer describes it does), you can open your client console (the console that you can access by pressing the `~` key) and type `.info` while holding the Custom Item. This will display information about the Custom Item, if you are holding nothing, it will display the info of the first Custom Item in your inventory based on the order of your items, regular players can also do this with their client console as well. 
+To check what a CustomItem does (or what the developer describes it does), you can open your client console (the console that you can access by pressing the `~` key) and type `.info` while holding the CustomItem. This will display information about the CustomItem, if you are holding nothing, it will display the info of the first CustomItem in your inventory based on the order of your items, regular players can also do this with their client console as well. 
 
-You may also do `info <Custom Item ID>` in your remote admin to check an item directly without having it in your inventory. _// Not implemented yet_
+You may also do `info <CustomItemID>` in your remote admin to check an item directly without having it in your inventory. _// Not implemented yet_
 
 # Spawners
 
@@ -85,6 +85,8 @@ The implemented SpawnerTypes for the base API are as follows:
 
 Different SpawnerTypes have different CustomData needed for them to function. 
 
+### ITEM Spawners
+
 For ITEM Spawners, you need to input a item ID or a CustomItemID in order for it to spawn things. For example: 
 
 `addsp ITEM 1 0`
@@ -94,6 +96,8 @@ This command will create a spawner that spawns a Janitor Card every 1 second at 
 `addsp ITEM 1 debug_gun`
 
 This command will create a spawner that spawns a CustomItem with the ID `debug_gun` at your current location. 
+
+### ROLE Spawners
 
 For ROLE Spawners, you need to input a RoleID and optionally, a pool RoleID or Targeter. For example:
 
