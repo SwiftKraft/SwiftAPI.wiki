@@ -75,3 +75,39 @@ Here is a list of commands for spawners and a brief description of what they do:
 - `toggleallsp <true/false>`
 #Toggles all spawners on or off. *// Not implemented yet.*
 
+## Spawner Types
+
+The implemented SpawnerTypes for the base API are as follows:
+
+- ITEM
+- ROLE
+
+Different SpawnerTypes have different CustomData needed for them to function. 
+
+For ITEM Spawners, you need to input a item ID or a CustomItemID in order for it to spawn things. For example: 
+
+`addsp ITEM 1 0`
+
+This command will create a spawner that spawns a Janitor Card every 1 second at your current location (Which is around 1 unit below your camera, at your player's center of mass)
+
+`addsp ITEM 1 debug_gun`
+
+This command will create a spawner that spawns a CustomItem with the ID `debug_gun` at your current location. 
+
+For ROLE Spawners, you need to input a RoleID and optionally, a pool RoleID or Targeter. For example:
+
+`addsp ROLE 1 0/2`
+
+This command will create a spawner that sets a random Spectator to SCP-173 every 1 second. The first number in the `0/2` is the RoleID for the spawnee, and the second number is for the pool of players it should pull from, identified based on their current role. In this case, it is `2`, which is the RoleID for Spectator. 
+
+The same format will apply to Targeters. Such as:
+
+`addsp ROLE 1 0/@ALL`
+
+This command will do the same thing as the previous, except that it will choose a random player from all the players on the server that is currently not the role it is trying to spawn them as. Which is SCP-173 (RoleID 0) in this case. 
+
+You can also just input a RoleID like follows:
+
+`addsp ROLE 1 0`
+
+This will default to spawning Spectators. 
