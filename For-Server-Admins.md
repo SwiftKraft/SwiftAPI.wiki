@@ -54,8 +54,6 @@ You may also do `info <Custom Item ID>` in your remote admin to check an item di
 
 # Spawners
 
-## Using Spawners
-
 Here is a list of commands for spawners and a brief description of what they do: 
 
 - addsp <Spawner Type> <Timer (In Seconds)> <Custom Data> #Adds a spawner at your current location.
@@ -66,5 +64,5 @@ Here is a list of commands for spawners and a brief description of what they do:
 - delsp <Spawner ID> #Deletes a spawner.
 - togglesp <Spawner ID> [true/false] #Pauses or unpauses a spawner. 
 - clearsp #Deletes all spawners.
-- toggleallsp <true/false> #Toggles all spawners on or off. 
+- toggleallsp <true/false> #Toggles all spawners on or off. *// Not implemented yet.*
 
