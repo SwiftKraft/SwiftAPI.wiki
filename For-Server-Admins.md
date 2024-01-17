@@ -81,7 +81,7 @@ Here is a list of commands for spawners and a brief description of what they do:
 The implemented SpawnerTypes for the base API are as follows:
 
 - [ITEM](#ITEM-Spawners)
-- ROLE
+- [ROLE](#ROLE-Spawners)
 
 Different SpawnerTypes have different CustomData needed for them to function. 
 
