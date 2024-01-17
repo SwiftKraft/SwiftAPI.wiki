@@ -45,7 +45,7 @@ You can also use Targeters to give a group of players CustomItems, like this:
 
 `customitem debug_gun @MTF`
 
-This will give all MTF operatives and Guards the Custom Item with the ID `debug_gun`. 
+This will give all MTF operatives and Guards the CustomItem with the ID `debug_gun`. 
 
 # Checking Custom Item Info
 
@@ -91,7 +91,7 @@ For ITEM Spawners, you need to input a item ID or a CustomItemID in order for it
 
 `addsp ITEM 1 0`
 
-This command will create a spawner that spawns a Janitor Card every 1 second at your current location (Which is around 1 unit below your camera, at your player's center of mass)
+This command will create a spawner that spawns a Janitor Keycard every 1 second at your current location (Which is around 1 unit below your camera, at your player's center of mass)
 
 `addsp ITEM 1 debug_gun`
 
