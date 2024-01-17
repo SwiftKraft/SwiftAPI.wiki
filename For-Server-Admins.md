@@ -115,4 +115,4 @@ You can also just input a RoleID like follows:
 
 `addsp ROLE 1 0`
 
-This will default to spawning Spectators. 
+The spawner will default to spawning Spectators in if no secondary value is provided after the `/`, or if the `/` is nonexistent. 
