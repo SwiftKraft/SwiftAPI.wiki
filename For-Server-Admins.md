@@ -16,6 +16,7 @@ The Targeter can be entered into commands that support it to apply the command t
 
 - @ALL - All players currently connected to the server.
 - @ALIVE - All players currently alive. 
+- @DEAD - All players that are in Spectator. 
 - @HUMAN - All humans.
 - @SCP - All players of the SCP faction (Excluding SCP-1507 instances).
 - @MTF - All MTF operative and Guards.
