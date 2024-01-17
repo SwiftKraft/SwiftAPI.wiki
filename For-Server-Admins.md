@@ -26,6 +26,7 @@ The Targeter can be entered into commands that support it to apply the command t
 - @ARMED - All humans that have a firearm in their inventory.
 - @UNARMED - All humans that have no firearms in their inventory.
 - @INVFULL - All humans that have a full inventory.
+- @INVEMPTY - All humans that have an empty inventory. 
 
 # Giving Custom Items
 
@@ -50,3 +51,11 @@ This will give all MTF operatives and Guards the Custom Item with the ID `debug_
 To check what a custom item does (or what the developer describes it does), you can open your client console (the console that you can access by pressing the `~` key) and type `.info` while holding the Custom Item. This will display information about the Custom Item, if you are holding nothing, it will display the info of the first Custom Item in your inventory based on the order of your items, regular players can also do this with their client console as well. 
 
 You may also do `info <Custom Item ID>` in your remote admin to check an item directly without having it in your inventory. _// Not implemented yet_
+
+# Spawners
+
+## Using Spawners
+
+Here is a list of commands for spawners and a brief description of what they do: 
+
+- addsp <Spawner Type ID> <Timer (In Seconds)> <Custom Data>
