@@ -29,7 +29,7 @@ The Targeter can be entered into commands that support it to apply the command t
 - @INVFULL - All humans that have a full inventory.
 - @INVEMPTY - All humans that have an empty inventory. 
 
-# Giving Custom Items
+# Custom Items
 
 To give a CustomItem to a player or a group of players, you can type `customitem <Custom Item ID> [Target]` (or `cust` for short) in your text-based Remote Admin panel. CustomItemIDs are separate from item IDs, they are registered upon plugin load, each plugin may add different custom items with different CustomItemIDs, so make sure to check them with `customitemlist` (or `clist` for short). 
 
@@ -45,9 +45,7 @@ You can also use Targeters to give a group of players CustomItems, like this:
 
 `customitem debug_gun @MTF`
 
-This will give all MTF operatives and Guards the CustomItem with the ID `debug_gun`. 
-
-# Checking Custom Item Info
+This will give all MTF operatives and Guards the CustomItem with the ID `debug_gun`.
 
 To check what a CustomItem does (or what the developer describes it does), you can open your client console (the console that you can access by pressing the `~` key) and type `.info` while holding the CustomItem. This will display information about the CustomItem, if you are holding nothing, it will display the info of the first CustomItem in your inventory based on the order of your items, regular players can also do this with their client console as well. 
 
