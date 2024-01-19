@@ -16,7 +16,7 @@ The Targeter can be entered into commands that support it to apply the command t
 
 - @ALL - All players currently connected to the server.
 - @ALIVE - All players currently alive. 
-- @DEAD - All players that are in Spectator. *// Not implemented yet*
+- @DEAD - All players that are in Spectator. 
 - @HUMAN - All humans.
 - @SCP - All players of the SCP faction (Excluding SCP-1507 instances).
 - @MTF - All MTF operative and Guards.
@@ -49,7 +49,7 @@ This will give all MTF operatives and Guards the CustomItem with the ID `debug_g
 
 To check what a CustomItem does (or what the developer describes it does), you can open your client console (the console that you can access by pressing the `~` key) and type `.info` while holding the CustomItem. This will display information about the CustomItem, if you are holding nothing, it will display the info of the first CustomItem in your inventory based on the order of your items, regular players can also do this with their client console as well. 
 
-You may also do `info <CustomItemID>` in your remote admin to check an item directly without having it in your inventory. _// Not implemented yet_
+You may also do `info <CustomItemID>` in your remote admin to check an item directly without having it in your inventory. 
 
 # Spawners
 
@@ -72,7 +72,7 @@ Here is a list of commands for spawners and a brief description of what they do:
 - `clearsp`
 #Deletes all spawners.
 - `toggleallsp <true/false>`
-#Toggles all spawners on or off. *// Not implemented yet.*
+#Toggles all spawners on or off. 
 
 ## Spawner Types
 
