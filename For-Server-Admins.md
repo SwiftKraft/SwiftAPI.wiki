@@ -18,12 +18,12 @@ The Targeter can be entered into commands that support it to apply the command t
 - @ALIVE - All players currently alive. 
 - @DEAD - All players that are in Spectator. 
 - @HUMAN - All humans.
-- @SCP - All players of the SCP faction (Excluding SCP-1507 instances).
-- @MTF - All MTF operative and Guards.
+- @SCP - All players of the SCP faction.
+- @MTF - All MTF Operatives and Guards.
 - @CI - All Chaos Insurgents.
 - @SCI - All Scientists.
 - @CD - All Class D Personnel.
-- @FLA - All instances of SCP-1507 (Pink Flamingos). // Temporarily disabled
+- @FLA - All instances of SCP-1507 (Pink Flamingos). (TEMPORARILY DISABLED)
 - @ARMED - All humans that have a firearm in their inventory.
 - @UNARMED - All humans that have no firearms in their inventory.
 - @INVFULL - All humans that have a full inventory.
