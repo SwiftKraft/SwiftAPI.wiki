@@ -23,7 +23,7 @@ The Targeter can be entered into commands that support it to apply the command t
 - @CI - All Chaos Insurgents.
 - @SCI - All Scientists.
 - @CD - All Class D Personnel.
-- @FLA - All instances of SCP-1507 (Pink Flamingos).
+- @FLA - All instances of SCP-1507 (Pink Flamingos). // Temporarily disabled
 - @ARMED - All humans that have a firearm in their inventory.
 - @UNARMED - All humans that have no firearms in their inventory.
 - @INVFULL - All humans that have a full inventory.
